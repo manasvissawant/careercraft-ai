@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Environment
+.env
+.env.local
+venv/
+env/
+
+# Secrets - NEVER commit these
+*.key
+secrets.json
+
+# Cloud Shell temp files
+.cache/
